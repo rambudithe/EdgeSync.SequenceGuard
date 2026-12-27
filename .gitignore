@@ -1,0 +1,7 @@
+**/obj/
+**/bin/
+packages/
+*.nupkg
+.vs/
+*.user
+.DS_Store
