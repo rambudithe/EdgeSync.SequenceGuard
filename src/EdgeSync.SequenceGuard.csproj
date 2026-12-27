@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Thread-safe, bounded sequence tracking for IoT telemetry. Detect gaps, duplicates, reordered messages and delayed arrivals per device session.</Description>
+    <PackageTags>iot;telemetry;mqtt;deduplication;edge;sequence</PackageTags>
+    <RepositoryUrl>https://github.com/rambudithe/EdgeSync.SequenceGuard</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/rambudithe/EdgeSync.SequenceGuard</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageReleaseNotes>Initial .NET 8 release with bounded per-session sequence tracking, independent delay flags and documented MQTT integration.</PackageReleaseNotes>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

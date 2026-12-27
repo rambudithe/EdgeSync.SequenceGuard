@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RestoreSources>$(MSBuildThisFileDirectory)../packages</RestoreSources>
+    <RestorePackagesPath>$(MSBuildThisFileDirectory)obj/feed</RestorePackagesPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="EdgeSync.SequenceGuard" Version="$(Version)" />
+  </ItemGroup>
+</Project>

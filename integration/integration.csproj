@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../src/EdgeSync.SequenceGuard.csproj" />
+    <PackageReference Include="EdgeSync.Buffer" Version="1.0.3" />
+    <PackageReference Include="EdgeSync.Polly" Version="1.0.1" />
+    <PackageReference Include="MQTTnet" Version="4.3.7.1207" />
+  </ItemGroup>
+</Project>
